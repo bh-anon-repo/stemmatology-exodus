@@ -1,0 +1,1353 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Exode, Bible Historiale, éd. critique</title>
+         </titleStmt>
+         <publicationStmt>
+            <p part="N">Encodage des variantes textuelle</p>
+         </publicationStmt>
+         <sourceDesc default="false">
+            <listWit>
+               <witness xml:id="Bein129">New Haven, Beinecke Library, 129 [Francia o Inghilterra,
+                  XIII sec.]</witness>
+               <witness xml:id="BnF152">Parigi, Bibliothèque nationale de France, fr. 152 [Parigi,
+                  XIII sec.]</witness>
+               <witness xml:id="JenEl9596">Jena, Universitätsbibliothek, El. fol. 95–96 [Jena, XIII
+                  sec.]</witness>
+               <witness xml:id="BR987">Bruxelles, Bibliothèque royale Albert Ier, II.
+                  987 [Bruxelles, XIV sec.]</witness>
+               <witness xml:id="Maz312">Parigi, Bibliothèque Mazarine, 312 (ex 532) [Parigi, XIII
+                  sec.]</witness>
+               <witness xml:id="BnF155">Parigi, Bibliothèque nationale de France, fr. 155 [Parigi,
+                  XIV sec.]</witness>
+               <witness xml:id="BL19DIII">Londra, British Library, Royal 19 D III [Londra, XIV
+                  sec.]</witness>
+               <witness xml:id="Ars5059">Parigi, Bibliohèque de l'Arsenal, [Londra, 1310]</witness>
+               <witness xml:id="vulg">
+                  <bibl default="false" status="draft">Biblia Sacra iuxta Latinam Vulgatam Versionem
+                     ad codicum fidem iussu Pii PP. XI cura et studio monachorum abbatiae
+                     pontificiae Sancti Hieronymi in Urbe Ordinis Sancti Benedicti edita. Tomus I:
+                     Genesis. Romae: Typis Polyglottis Vaticanis, 1926.</bibl>
+               </witness>
+               <witness xml:id="hs">
+                  <bibl default="false" status="draft">Historia Scholastica, Petrus Comestor,
+                     édition Migne (tome 198, col. 1045 1142)</bibl>
+               </witness>
+            </listWit>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+      <body>
+         <p xml:id="Ex.pref.rubrica" part="N">
+            <app type="om" xml:id="a_1">
+               <rdg wit="#BR987 #Ars5059 #BL19DIII #BnF155 #Bein129 #Maz312"> Chi <app type="om"
+                     xml:id="a_2">
+                     <rdg wit="#BnF155 #BR987 #Ars5059">apres</rdg>
+                     <rdg wit="#Maz312 #BL19DIII #Bein129 #hs" type="om"/>
+                  </app> commenche <app type="macro-semlex:faible" subtype="changdes" xml:id="a_3">
+                     <rdg wit="#Ars5059 #BR987 #BnF155">le liure dExodes</rdg>
+                     <rdg wit="#Maz312 #Bein129 #BL19DIII #hs">
+                        <app type="translation" xml:id="a_4">
+                           <rdg wit="#BL19DIII #Bein129 #Maz312">Exodes</rdg>
+                           <rdg wit="hs">Exodus</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+                  <app type="add" xml:id="a_5">
+                     <rdg wit="#BL19DIII">qui parle de lissue des filz israel degypte.</rdg>
+                     <rdg wit="#Maz312 #Bein129 #Ars5059 #BR987 #BnF155 #hs"/>
+                  </app>
+                  <app type="macrostruct" xml:id="a_6">
+                     <rdg wit="#Maz312 #Bein129 #BR987 #BnF155"/>
+                     <rdg wit="#BnF155 #Ars5059 #BL19DIII #hs">
+                        <app type="transpo" xml:id="a_7">
+                           <rdg wit="#BL19DIII" xml:id="rubrica">Et premierem̃t du seruage des filz israel. selon la bible.</rdg>
+                           <rdg wit="#BnF155 #Ars5059 #hs">
+                              <app type="translation" xml:id="a_8">
+                                 <rdg wit="hs">De servitute filiorum Israel.</rdg>
+                                 <rdg wit="#Ars5059 #BnF155" corresp="#rubrica">Du seruage les filz israel selonc la bible.</rdg>
+                              </app>
+                           </rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BnF152 #JenEl9596" type="om"/>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">ID EST EXODUS</quote>
+            <bibl default="false" status="draft">hs</bibl>
+         </cit>
+         <p xml:id="Praefatio.Col.1141B" part="N">
+            <app type="macrostruct" xml:id="a_9">
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #Bein129 #hs">Praefatio [Col. 1141B]
+                     <note>Prefatio</note>
+               </rdg>
+               <rdg wit="#Ars5059">Praefatio [Col. 1141B] <note>Passage déplacé avant la rubrique du
+                     chapitre IV. De submersione parvulorum.</note>
+               </rdg>
+               <rdg wit="#BL19DIII #JenEl9596">CAP. I. Praefatio [Col. 1141B] <note>Passage déplacé
+                     à la fin du chapitre I (Exode 1)</note>
+               </rdg>
+            </app>
+         </p>
+         <p xml:id="Prefatio.Col.1141B" part="N">
+            <app type="macrostuct" xml:id="a_10">
+               <rdg wit="#BL19DIII">Rubriche ꝑ maniere de prologue</rdg>
+               <rdg wit="#hs #Ars5059 #BnF155 #Bein129 #BR987 #Maz312 #JenEl9596 #BnF152"/>
+            </app>
+            <app type="macrostuct" xml:id="a_11">
+               <rdg wit="#BnF152">.I.</rdg>
+               <rdg wit="#Ars5059 #BnF155 #Bein129 #BR987  #Maz312 #JenEl9596 #BL19DIII #hs"/>
+            </app>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_12">
+               <rdg wit="#Maz312 #BnF155 #Bein129 #Ars5059 #BnF152 BL19DIII">L</rdg>
+               <rdg wit="#BR987" type="om"/>
+               <rdg wit="#JenEl9596">Ceste</rdg>
+            </app> ystoire <app type="add" xml:id="a_13">
+               <rdg wit="#JenEl9596" type="add">de lectre</rdg>
+               <rdg wit="#BL19DIII #BR987 #Bein129 #BnF155 #Ars5059 #BnF152 #Maz312 #hs"/>
+            </app>
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_14">
+               <rdg wit="#BR987 #BnF152 #Bein129 #JenEl9596 #Maz312 #BnF155 #hs">
+                  <app type="translation" xml:id="a_15">
+                     <rdg wit="hs">sed eadem continuata</rdg>
+                     <rdg wit="#BR987 #BnF152 #Bein129 #JenEl9596 #Maz312 #BnF155">
+                        <app type="graph" xml:id="a_16">
+                           <rdg wit="#BR987">ains est de le meisme hystoire ꝯtinuee de celui.</rdg>
+                           <rdg wit="#BnF155">ains est de la meismes histoire ꝯtinuee de
+                              celui.</rdg>
+                           <rdg wit="#BnF152">ains est dele misme hystoire ꝯtinuee de celui. </rdg>
+                           <rdg wit="#Maz312">Ains est dele meisme hystoire continuee de celui</rdg>
+                           <rdg wit="#JenEl9596">Ains est de la meisme histoire continuee de
+                              cellui</rdg>
+                           <rdg wit="#Ars5059">ains est de la meisme histoire. continuee de
+                              celui.</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">ains est de celle meisme hystoire. et continuee de celui.</rdg>
+            </app>
+            <cit>
+               <quote xml:lang="la">Historia sequitur Exodi, non alia quidem a praedicta, sed eadem
+                  continuata</quote>
+               <bibl default="false" status="draft">hs</bibl>
+            </cit>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_17">
+               <rdg wit="#BL19DIII">afin que</rdg>
+               <rdg wit="#BnF152 #JenEl9596 #BR987 #Bein129 #BnF155 #Maz312 #Ars5059">
+                  <app type="graph" xml:id="a_18">
+                     <rdg wit="#BR987 #BnF152">pour chou q̃</rdg>
+                     <rdg wit="#BnF155 #Bein129 #JenEl9596 #Ars5059">pource que</rdg>
+                     <rdg wit="#Maz312">pour chou que</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <cit>
+               <quote xml:lang="la">sed propter fastidium tollendum</quote>
+               <bibl default="false" status="draft">hs</bibl>
+            </cit>
+            <app type="om" xml:id="a_19">
+               <rdg wit="#BnF155"/>
+               <rdg wit="#BnF151 #JenEl9596 #Maz312 #BR987 #BnF152 #BL19DIII #Ars5059 #hs">
+                  <app type="translatio" xml:id="a_20">
+                     <rdg wit="#hs">quarum</rdg>
+                     <rdg wit="#BnF151 #JenEl9596 #Maz312 #BR987 #BnF152 #BL19DIII #Ars5059"
+                        >dont</rdg>
+                  </app>
+               </rdg>
+            </app> chascuns des liures a sen ꝓpre non. <cit>
+               <quote xml:lang="la">quarum quaelibet proprium libri sortita est vocabulum</quote>
+               <bibl default="false" status="draft">hs</bibl>
+            </cit>
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_21">
+               <rdg wit="#BL19DIII">Le premier est appele genesis</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 JenEl9596 #Bein129">
+                  <app type="graph" xml:id="a_22">
+                     <rdg wit="#BR987">li p̾miers a</rdg>
+                     <rdg wit="#BnF152">li p̾miers a</rdg>
+                     <rdg wit="#Maz312">li p̾miers a</rdg>
+                     <rdg wit="JenEl9596">Le p̾mier a</rdg>
+                     <rdg wit="#Bein129">Le premier a</rdg>
+                     <rdg wit="#Ars5059">Li premiers a</rdg>
+                  </app>
+                  <app type="om" xml:id="a_23">
+                     <rdg wit="#Ars5059" type="om"/>
+                     <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 JenEl9596 #Bein129">a</rdg>
+                  </app>
+                  <app type="graph" xml:id="a_24">
+                     <rdg wit="#BR987 #Maz312 #JenEl9596">nom genesis</rdg>
+                     <rdg wit="#BnF152 #Ars5059">nom Genesis</rdg>
+                     <rdg wit="#Bein129">nom genesim</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_25">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #JenEl9596 #BL19DIII #Bein129">cause</rdg>
+               <rdg wit="#Maz312">cose</rdg>
+            </app>
+            <app type="macro-semlex:faible" subtype="changdes" xml:id="a_26">
+               <rdg wit="#BR987 #JenEl9596">
+                  <app type="graph" xml:id="a_27">
+                     <rdg wit="#BR987">li liures deut̾onomes </rdg>
+                     <rdg wit="JenEl9596">liure deuteronomes</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #BL19DIII">
+                  <app type="graph" xml:id="a_28">
+                     <rdg wit="#Ars5059 #BnF155 #Maz312 #Bein129">deutronomes</rdg>
+                     <rdg wit="#BnF152 #BL19DIII">deuteronome</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="add" xml:id="a_29">
+               <rdg wit="#BL19DIII">est nõme</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 Maz312 JenEl9596 #Bein129"/>
+            </app>
+            <app type="add" xml:id="a_30">
+               <rdg wit="#BR987 #Ars5059 #BnF152 #BnF155 #Maz312 #JenEl9596 #Bein129" type="add">
+                  <app type="graph" xml:id="a_31">
+                     <rdg wit="#BR987">p̃ les causes q̃ uous uerres qnͣt nous traiterons deus.</rdg>
+                     <rdg wit="#Ars5059">pour les causes que uous uerrez quant nouz traiteronz deuz.</rdg>
+                     <rdg wit="#BnF155">pour les causes que uos uerrez quant nous traiterons de eus.</rdg>
+                     <rdg wit="#BnF152">pour les causes que uous uerres. qnͣt nous traiterons daus.</rdg>
+                     <rdg wit="Maz312">pour les causes que uous uerres qnͣt nous traiteronsdaus.</rdg>
+                     <rdg wit="#JenEl9596">pour les causes que uous uerrez quãt nous traiterons deulz</rdg>
+                     <rdg wit="#Bein129">pour les causes que uous uerrez. quant nous traicterons deulz.</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII #hs"/>
+            </app>
+         </p>
+         <p xml:id="Es.1.1">
+            <app type="macrostruct" xml:id="a_32">
+               <rdg wit="#BL19DIII">.I.</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #Bein129 #BnF152 #Maz312 #JenEl9596"/>
+            </app>
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_33">
+               <rdg wit="#Bein129">enfans</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #vulg">
+                  <app type="translation" xml:id="a_34">
+                     <rdg wit="#vulg">filiorum</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII">
+                        <app type="graph" xml:id="a_35">
+                           <rdg wit="#BR987 #BnF152">fiex</rdg>
+                           <rdg wit="#Ars5059 #BnF155 #JenEl9596 #BL19DIII">filz</rdg>
+                           <rdg wit="Maz312">fieux</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+            </app>
+            <cit>
+               <quote xml:lang="la">Haec sunt nomina filiorum Israel</quote>
+               <bibl default="false" status="draft">vulg</bibl>
+            </cit>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_36">
+               <rdg wit="#BR987 #BnF155 #Maz312 #JenEl9596 #BL19DIII #Bein129">a</rdg>
+               <rdg wit="#Ars5059 #BnF152">
+                  <app type="graph" xml:id="a_37">
+                     <rdg wit="#Ars5059">auec</rdg>
+                     <rdg wit="#BnF152">auoec</rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">qui ingressi sunt in Aegyptum cum Iacob singuli cum domibus suis
+               introierunt</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.1.3">
+            <app type="semlex:nonsens" xml:id="a_38">
+               <rdg wit="#BL19DIII">ysaac</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129 #vulg">
+                  <app type="translation" xml:id="a_39">
+                     <rdg wit="#vulg">Issachar</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                        <app type="graph" xml:id="a_40">
+                           <rdg wit="#BR987 #Ars5059 #BnF152 #Maz312 #JenEl9596">ysachar</rdg>
+                           <rdg wit="#BnF155 #Bein129">yzachar</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">Issachar Zabulon et Beniamin</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.1.5">
+            <app type="ms" xml:id="a_41">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #BL19DIII #Bein129">
+                  <app type="graph" xml:id="a_42">
+                     <rdg wit="#BR987">qͥ estoient issues</rdg>
+                     <rdg wit="#Ars5059 #BnF155">qui estoient issues</rdg>
+                     <rdg wit="#Bein129">qui estoient yssues</rdg>
+                     <rdg wit="#BL19DIII #Maz312">qui estoiẽt issues</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#JenEl9596">qui furent issues</rdg>
+               <rdg wit="#BnF152 #vulg">
+                  <app type="translation" xml:id="a_43">
+                     <rdg wit="#vulg">qui egressi sunt</rdg>
+                     <rdg wit="#BnF152">issirent</rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">erant igitur omnes animae eorum qui egressi sunt de femore Iacob septuaginta</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.1.7">
+            <app type="semlex:faible" subtype="morpholex" xml:id="a_44">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #JenEl9596 #Bein129 #BnF152 #vulg">
+                  <app type="translation" xml:id="a_45">
+                     <rdg wit="#vulg">impleverunt</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #JenEl9596 #Bein129 #BnF152">
+                        <app type="graph" xml:id="a_46">
+                           <rdg wit="#BR987">aemplirent</rdg>
+                           <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129 #BnF152">emplirent</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">remplirẽt</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">filii Israel creverunt et quasi germinantes multiplicati sunt ac roborati nimis impleverunt terram</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.1.8">
+            <app type="semlex:faible" subtype="gramm" xml:id="a_47">
+               <rdg wit="#BL19DIII">Si</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">dont</rdg>
+            </app>
+            <app type="macro-semlex:nonsens" xml:id="a_48">
+               <rdg wit="JenEl9596" type="nonsens">que Ioseph ne congnoissoit mie.</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Bein129 #BL19DIII #vulg #Maz312">
+                  <app type="translation" xml:id="a_49">
+                     <rdg wit="#vulg">qui ignorabat Ioseph</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Bein129 #BL19DIII #Maz312">
+                        <app type="graph" xml:id="a_50">
+                           <rdg wit="#BR987 #BnF152">qͥ</rdg>
+                           <rdg wit="#Ars5059 #Maz312 #BL19DIII #BnF155 #Bein129">qui</rdg>
+                        </app>
+                        <app type="transpo" xml:id="a_51">
+                           <rdg wit="#BL19DIII" xml:id="ne_congnoissoit">ne congnoissoit</rdg>
+                           <rdg wit="#Ars5059 #Maz312 #BnF155 #Bein129" xml:id="Ioseph">Ioseph</rdg>
+                        </app>
+                        <app type="transpo" xml:id="a_52">
+                           <rdg wit="#Ars5059 #Maz312 #BnF155 #Bein129" corresp="#ne_congnoissoit">ne congnoissoit</rdg>
+                           <rdg wit="#BL19DIII" corresp="#Ioseph">Ioseph</rdg>
+                        </app>
+                        <cit>
+                           <quote xml:lang="la">surrexit interea rex novus super Aegyptum qui ignorabat Ioseph</quote>
+                           <bibl default="false" status="draft">vulg</bibl>
+                        </cit>
+                     </rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <p xml:id="Es.1.9">
+            <app type="macro-semlex:nonsens" xml:id="a_53">
+               <rdg wit="#Ars5059 #BnF155" type="nonsens">
+                  <app type="graph" xml:id="a_54">
+                     <rdg wit="#Ars5059">moult fors de nous.</rdg>
+                     <rdg wit="#BnF155">młt fors de nous.</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129 #vulg">
+                  <app type="translation" xml:id="a_55">
+                     <rdg wit="#vulg">fortior nobis</rdg>
+                     <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">
+                        <app type="graph" xml:id="a_56">
+                           <rdg wit="#BR987">et plus fors</rdg>
+                           <rdg wit="#BnF152 #Maz312 #Bein129 #BL19DIII">et plus fort</rdg>
+                           <rdg wit="#JenEl9596">et pluffort</rdg>
+                        </app>
+                        <app type="semlex:faible" subtype="gramm" xml:id="a_57">
+                           <rdg wit="#BL19DIII">que</rdg>
+                           <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">de</rdg>
+                        </app>
+                        <app type="graph" xml:id="a_58">
+                           <rdg wit="#BR987 #Maz312 #JenEl9596 #BL19DIII #Bein129">nous.</rdg>
+                           <rdg wit="#BnF152">noꝰ.</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">et ait ad populum suum: ecce populus filiorum Israel multus et fortior nobis</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.1.10">
+            <app type="macro-semlex:faible" subtype="gramm" xml:id="a_59">
+               <rdg wit="#BR987 #Ars5059 #Maz312 #BnF155 #BnF152 #JenEL9596 #Bein129">par quoi</rdg>
+               <rdg wit="#BL19DIII">si quilz</rdg>
+            </app>
+            <app type="ms" xml:id="a_60">
+               <rdg wit="#BR987 #Maz312 #JenEl9596 #Bein129 #Ars5059 #BnF155 #vulg">
+                  <app type="translation" xml:id="a_61">
+                     <rdg wit="#vulg">multiplicetur</rdg>
+                     <rdg wit="#BR987 #Maz312 #JenEl9596 #Bein129 #Ars5059 #BnF155">
+                        <app type="graph" xml:id="a_62">
+                           <rdg wit="#BR987">młtepliieche⟦nt⟧</rdg>
+                           <rdg wit="#Ars5059 #BnF15">monteplie</rdg>
+                           <rdg wit="#Maz312">multeplieche</rdg>
+                           <rdg wit="#JenEl9596">multeplie</rdg>
+                           <rdg wit="#Bein129">multiplie</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BnF152 #BL19DIII">
+                  <app type="graph" xml:id="a_63">
+                     <rdg wit="#BL19DIII">multiplient</rdg>
+                     <rdg wit="#BnF152">multepliechent</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="ms" xml:id="a_64">
+               <rdg wit="#BR987 #Maz312 #JenEl9596 #Bein129 #Ars5059 #BnF155 #BnF152 #vulg">
+                  <app type="translation" xml:id="a_65">
+                     <rdg wit="#vulg">ingruerit</rdg>
+                     <rdg wit="#BR987 #Maz312 #JenEl9596 #Bein129 #Ars5059 #BnF155 #BnF152">
+                        <app type="graph" xml:id="a_66">
+                           <rdg wit="#BR987 #Maz312 #JenEl9596 #Bein129">puist mie esleuer</rdg>
+                           <rdg wit="BnF152">puist esleuer</rdg>
+                           <rdg wit="#Ars5059 #BnF155">puisse mie esleuer</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">puissent elleuer</rdg>
+            </app>
+            <app type="transpo" xml:id="a_67">
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129" xml:id="par_bataille">par bataille</rdg>
+               <rdg wit="#Ars5059" xml:id="encontre_nous">encontre nous</rdg>
+            </app>
+            <app xml:id="a_68">
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129" corresp="#encontre_nous">encontre nous</rdg>
+               <rdg wit="#Ars5059" corresp="#par_bataille">par bataille</rdg>
+            </app>
+            <app type="transpo" xml:id="a_69">
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129" xml:id="bataille">bataille</rdg>
+               <rdg wit="#Ars5059" xml:id="autre">autre</rdg>
+            </app>
+            <app xml:id="a_70">
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129"
+                  corresp="#autre">autre</rdg>
+               <rdg wit="#Ars5059" corresp="#bataille">bataille</rdg>
+            </app>
+            <app type="om" xml:id="a_71">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">mie</rdg>
+               <rdg wit="#BL19DIII"/>
+            </app>
+            <app type="macro-semlex:gramm" xml:id="a_72">
+               <rdg wit="#BR987 #JenEl9596">
+                  <app type="graph" xml:id="a_73">
+                     <rdg wit="#BR987">mie aidier a nos anemis.</rdg>
+                     <rdg wit="#JenEl9596">mie aidier a noz ennemis</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BnF155 #BnF152 #Maz312 #BL19DIII #Bein129 #Ars5059">
+                  <app type="graph" xml:id="a_74">
+                     <rdg wit="#Ars5059 #BnF152 #Maz312">mie aidier nos anemis.</rdg>
+                     <rdg wit="#BnF155">mie aidier noz annemis.</rdg>
+                     <rdg wit="#BL19DIII">aydier nos ennemys.</rdg>
+                     <rdg wit="#Bein129">mie aidier noz ennemys</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="macro-semlex:nonsens" xml:id="a_75">
+               <rdg wit="#BR987 #JenEl9596" type="nonsens">
+                  <app type="graph" xml:id="a_76">
+                     <rdg wit="#BR987">et ensi puissons estre apais e no t̾e.</rdg>
+                     <rdg wit="#JenEl9596">et ainsi puissons est̾ en paix en nostre terre</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Maz312 #Ars5059 #BnF155 #BnF152 #BL19DIII #Bein129 #vulg">
+                  <app type="translation" xml:id="a_77">
+                     <rdg wit="#vulg">que nobis egrediatur de terra</rdg>
+                     <rdg wit="#Ars5059 #Maz312 #BnF155 #BnF152 #BL19DIII #Bein129">
+                        <app type="graph" xml:id="a_78">
+                           <rdg wit="#Ars5059">Et euz issir empais. et</rdg>
+                           <rdg wit="#BnF155">Et einsi issir en pais ⁊</rdg>
+                           <rdg wit="#BnF152">Et ensi puissent issir en pais ⁊</rdg>
+                           <rdg wit="#Maz312">Et enssi puissent issir en pais et</rdg>
+                           <rdg wit="#BL19DIII">et puissent ainsi issir en paix et</rdg>
+                           <rdg wit="#Bein129">Et ainsy puissent Issir en paix</rdg>
+                        </app>
+                        <app type="semlex:faible" subtype="gramm" xml:id="a_79">
+                           <rdg wit="#Ars5059 #Maz312 #BnF155 #BnF152 #Bein129">deliurement</rdg>
+                           <rdg wit="#BL19DIII">franchement</rdg>
+                        </app>
+                        <app type="graph" xml:id="a_80">
+                           <rdg wit="#Ars5059">de nostre terre.</rdg>
+                           <rdg wit="#BnF155">de nr̃e t̾re.</rdg>
+                           <rdg wit="#BnF152">de no t̾re.</rdg>
+                           <rdg wit="#Maz312">de no t̾e</rdg>
+                           <rdg wit="#BL19DIII">de nostre t̾re. </rdg>
+                           <rdg wit="#Bein129">de no terre.</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">venite sapienter opprimamus eum ne forte multiplicetur et si ingruerit contra nos bellum addatur inimicis nostris expugnatisque nobis egrediatur de terra</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.1.11">
+            <app type="semlex:faible" subtype="gramm" xml:id="a_81">
+               <rdg wit="#Ars5059">Donques</rdg>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">Dont</rdg>
+               <rdg wit="#BL19DIII">Lors</rdg>
+            </app>
+            <app type="om" xml:id="a_82">
+               <rdg wit="#BL19DIII">cest assauoir</rdg>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129 #Ars5059" type="om"/>
+            </app>
+            <app type="semlex:faible" subtype="changdes" xml:id="a_83">
+               <rdg wit="#Maz312 #BnF152">phicon</rdg>
+               <rdg wit="#BR987 #BnF155 #BL19DIII #JenEl9596 #Bein129 #Ars5059 #vulg">
+                  <app type="translation" xml:id="a_84">
+                     <rdg wit="#vulg">Phiton</rdg>
+                     <rdg wit="#BR987 #BnF155 #BL19DIII #JenEl9596 #Bein129 #Ars5059">
+                        <app type="graph" xml:id="a_85">
+                           <rdg wit="#BR987">phyton</rdg>
+                           <rdg wit="#BnF155 #BL19DIII #JenEl9596 #Bein129 #Ars5059">phiton</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">praeposuit itaque eis magistrosoperum ut affligerent eos oneribus aedificaveruntque urbes tabernaculorum Pharaoni Phiton et Ramesses</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.12">
+            <app type="macro-semlex:faible" subtype="gramm" xml:id="a_86">
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">quil</rdg>
+               <rdg wit="#Ars5059 #BnF155">comme il</rdg>
+            </app>
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_87">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #Bein129">apresse</rdg>
+               <rdg wit="#JenEl9596 #BL19DIII #vulg">
+                  <app type="translation" xml:id="a_88">
+                     <rdg wit="#JenEl9596 #BL19DIII">oppressez</rdg>
+                     <rdg wit="#vulg">opprimebant</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="semlex:faible" subtype="morpholex" xml:id="a_89">
+               <rdg wit="#Ars5059">acroissoient</rdg>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129 #vulg">
+                  <app type="translation" xml:id="a_90">
+                     <rdg wit="#vulg">crescebat</rdg>
+                     <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">croissoient</rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">quantoque opprimebant eos tanto magis multiplicabantur et crescebat</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es.1.13">
+            <app type="semlex:faible" subtype="gramm" xml:id="a_91">
+               <rdg wit="#Ars5059">Donques</rdg>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">Dont</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">oderantque filios Israel Aegyptii et adfligebant inludentes eis</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Es-1.14">
+            <app type="add" xml:id="a_92">
+               <rdg wit="#Maz312 #BnF152 #Bein129">les</rdg>
+               <rdg wit="#BL19DIII #Ars5059 #BnF155 #BR987 #JenEl9596"/>
+            </app>
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_93">
+               <rdg wit="#BR987 #BnF155 #Ars5059 #BnF152 #Maz312 #JenEl9596 #Bein129 #vulg">
+                  <app type="translation" xml:id="a_94">
+                     <rdg wit="#vulg">luti et lateris</rdg>
+                     <rdg wit="#BR987 #BnF155 #Ars5059 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                        <app type="graph" xml:id="a_95">
+                           <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312">de brai et</rdg>
+                           <rdg wit="#JenEl9596 #Bein129">de bray et</rdg>
+                        </app>
+                        de
+                        <app type="semlex:nonsens" xml:id="a_96">
+                           <rdg wit="#Maz312" type="nonsens">treule</rdg>
+                           <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Bein129">tieule</rdg>
+                           <rdg wit="#JenEl9596">tuille</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">de lymon ou de boue. et de tuile.</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">atque ad amaritudinem perducebant vitam eorum operibus duris luti et lateris omnique famulatu quo in terrae operibus premebantur</quote>
+            <bibl default="false" status="draft">vulg</bibl>
+         </cit>
+         <p xml:id="Rubr.Es.I.Hist.II">
+            <app type="macrostruct" xml:id="a_97">
+               <rdg wit="#Ars5059">.II.</rdg>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129"/>
+            </app> 
+            hyst̃ sour ceste partie deuãt dite dexode:
+         </p>
+         <p xml:id="Col.1141C">
+            <app type="macro-semlex:faible" subtype="gramm" xml:id="a_98">
+               <rdg wit="#Ars5059 #BnF155">
+                  <app type="graph" xml:id="a_99">
+                     <rdg wit="#BR987">tressi adont q̃ cestui fu rois dont nous ꝑlons ore</rdg>
+                     <rdg wit="#JenEl9596">Iusques a dont que cestui fu roy dõt nous parlons
+                        ore</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #BL19DIII #Bein129">
+                  <app type="graph" xml:id="a_100">
+                     <rdg wit="#Ars5059">iusques a celui roi dont no parlons ore.</rdg>
+                     <rdg wit="#BnF155">iusques a celui rois dom nous ꝑlons ore</rdg>
+                     <rdg wit="#BnF152">tressi a cestui roy dõt no ꝑlons ore </rdg>
+                     <rdg wit="#Maz312">tressi a cestui roi de quoi no ꝑlons ore </rdg>
+                     <rdg wit="#BL19DIII">Iusques a cestui roy dont nous parlons ore.</rdg>
+                     <rdg wit="#Bein129">Iusques acestui roy dont nous parlons ore </rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_101">
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">chest</rdg>
+               <rdg wit="#Ars5059 #BnF155">cel</rdg>
+            </app>
+            <app type="transpo" xml:id="a_102">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596" xml:id="qui_fu">qui fu</rdg>
+               <rdg wit="#BL19DIII" xml:id="Ioseph2">Ioseph</rdg>
+            </app>
+            <app xml:id="a_103">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596" corresp="#Ioseph2">Ioseph</rdg>
+               <rdg wit="#BL19DIII" corresp="#qui_fu">qui fu</rdg>
+            </app>
+            <app type="transpo" xml:id="a_104">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596" xml:id="Amonophis">Amonophis</rdg>
+               <rdg wit="#BL19DIII" xml:id="ot_a_nom">ot a nom</rdg>
+            </app>
+            <app xml:id="a_105">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596" corresp="#ot_a_nom">ot a nom</rdg>
+               <rdg wit="#BL19DIII" corresp="#Amonophis">Amonophis</rdg>
+            </app>
+            <app type="semlex:faible" subtype="om" xml:id="a_106">
+               <rdg wit="#Ars5059 #BnF155 #BL19DIII #vulg">
+                  <app type="translation" xml:id="a_107">
+                     <rdg wit="#BL19DIII #Ars5059 #BnF155">rois</rdg>
+                     <rdg wit="#vulg">rex</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BR987 #BnF152 #JenEl9596 #Maz312 #Bein129"/>
+            </app>
+            <app type="semlex:faible" subtype="changdes" xml:id="a_108">
+               <rdg wit="#Bein129 #Maz312 #BnF155 #BR987 #BnF152 #Ars5059 #BL19DIII #hs">
+                  <app type="translation" xml:id="a_109">
+                     <rdg wit="#vulg">Nephres</rdg>
+                     <rdg wit="#Bein129 #Maz312 #BnF155 #BR987 #BnF152 #Ars5059 #BL19DIII">nephres</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#JenEl9596">nephires</rdg>
+            </app>
+            <app type="transpo" xml:id="a_110">
+               <rdg wit="#BR987 #Maz312 #BnF155 #JenEl9596 #BnF152 #Ars5059 #Bein129">
+                  <app type="ms" xml:id="a_111">
+                     <rdg wit="#BR987 #JenEl9596">les haoient</rdg>
+                     <rdg wit="#Maz312 #BnF155 BnF152 #Ars5059 #Bein129" xml:id="haoient">haoient</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII" xml:id="Les_egypciens">Les egypciens</rdg>
+            </app>
+            <app xml:id="a_112">
+               <rdg wit="#BR987 #Maz312 #BnF155 #JenEl9596 #BnF152 #Ars5059 #Bein129"
+                  corresp="#Les_egypciens">les egypciens</rdg>
+               <rdg wit="#BL19DIII" corresp="#haoient">haoient</rdg>
+            </app>
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_113">
+               <rdg wit="#JenEl9596 #Maz312 #BnF155 #BR987 #BnF152 #Ars5059 #BL19DIII">filz</rdg>
+               <rdg wit="#Bein129">enfans</rdg>
+            </app>
+            <app type="add" xml:id="a_114">
+               <rdg wit="#Ars5059" type="add">grant</rdg>
+               <rdg wit="#JenEl9596 #Maz312 #BnF155 #BR987 #BnF152 #Bein129 #BL19DIII"/>
+            </app> 
+            enuie 
+            <app type="om" xml:id="a_115">
+               <rdg wit="#Ars5059" type="om"/>
+               <rdg wit="#JenEl9596 #Maz312 #BnF155 #BR987 #BnF152 #Bein129 #BL19DIII">grant</rdg>
+            </app> 
+            sens 
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_116">
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #hs">
+                  <app type="translation" xml:id="a_117">
+                     <rdg wit="#vulg">et laboris industriam</rdg>
+                     <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII">
+                        <app type="graph" xml:id="a_118">
+                           <rdg wit="#BR987">et du gñt pooir de leur trauaill.</rdg>
+                           <rdg wit="#BnF155">et du gnͣt pouoir de leur trauail</rdg>
+                           <rdg wit="#BnF152">et du gnt pooir de leur trauail</rdg>
+                           <rdg wit="#Maz312">et de gnͣt pooir de leur tͣuail></rdg>
+                           <rdg wit="#JenEl9596">et du grant pooir de leur trauail. </rdg>
+                           <rdg wit="#BL19DIII">et du grant pouoir de leur trauail.</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Bein129">et de leur grant traueil</rdg>
+               <rdg wit="#Ars5059">et de leur traueil</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">tempore post mortem Joseph (Exod. I). Ab illo enim sub quo fuit Joseph, qui proprio nomine dictus est Nephres, octavus regnavit Ammonaphis, sub quo natus est Moyses. Regno autem translato ad aliam domum, rex ille ab hoc quasi novus, ignoravit beneficia Joseph, quae contulerat Aegypto, et odiebat Israel maxime, ut ait Iosephus, quia inviderunt eis Aegyptii propter virtutem ingenii, et laboris industriam, et affluentiam opum et sobolis nobilitatem. Et ait rex ad populum suum: «Populus Israel fere fortior est nobis; sapienter opprimamus eum, ne multiplicatus, vel ipse contra nos insurgat, vel addatur hostibus nostris, et egrediatur liber.» Imposuit ergo eis graves angarias operum</quote>
+            <bibl default="false" status="draft">hs</bibl>
+         </cit>
+         <p xml:id="Col.1141D">
+            <app type="macro-semlex:faible" subtype="gramm" xml:id="a_119">
+               <rdg wit="#BL19DIII">afin que</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                  <app type="graph" xml:id="a_120">
+                     <rdg wit="#BR987 #BnF155 #Ars5059 #Maz312">par quoi</rdg>
+                     <rdg wit="#BnF152">par coi</rdg>
+                     <rdg wit="#Bein129 #JenEl9596">parquoy</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_121">
+               <rdg wit="#BL19DIII">esbatemens</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF152 #BnF155 #Maz312 #JenEl9596 #BR987 #hs">
+                  <app type="translation" xml:id="a_122">
+                     <rdg wit="#BR987 #Ars5059 #BnF152 #BnF155 #Maz312 #JenEl9596 #Bein129">acolers</rdg>
+                     <rdg wit="#hs">amplexibus</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_123">
+               <rdg wit="#Ars5059 #BnF155 #BL19DIII">qui</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">Et</rdg>
+            </app> 
+            leur 
+            <app type="ms" xml:id="a_124">
+               <rdg wit="#Ars5059 #BnF155">feissent</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">
+                  <app type="graph" xml:id="a_125">
+                     <rdg wit="#BR987 #BnF152 #Maz312">fisent</rdg>
+                     <rdg wit="#BL19DIII #Bein129">firent</rdg>
+                     <rdg wit="#JenEl9596">fistrent</rdg>
+                  </app>
+               </rdg>
+            </app> 
+            quire 
+            <app type="add" xml:id="a_126">
+               <rdg wit="#Ars5059">autes</rdg>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129"/>
+            </app> 
+            tieules 
+            <app type="semlex:faible" subtype="changdes" xml:id="a_127">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #JenEl9596 #BL19DIII #Bein129 #hs">
+                  <app type="translation" xml:id="a_128">
+                     <rdg wit="#hs">Phithon</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #JenEl9596 #BL19DIII #Bein129">phiton</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Maz312 #BnF152">phicon</rdg>
+            </app>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_129">
+               <rdg wit="#BR987 #BnF152">
+                  <app type="graph" xml:id="a_130">
+                     <rdg wit="#BR987">nekedẽt</rdg>
+                     <rdg wit="#BnF152">neq̃dent</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Ars5059 #BnF155"> ne pourqnͣt</rdg>
+               <rdg wit="#JenEl9596 #Bein129">
+                  <app type="graph" xml:id="a_131">
+                     <rdg wit="#JenEl9596">Neantmoĩs</rdg>
+                     <rdg wit="#Bein129">nientmoins</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Maz312">adont</rdg>
+               <rdg wit="#BL19DIII">toutesoie</rdg>
+            </app>
+            <app type="om" xml:id="a_132">
+               <rdg wit="#Ars5059" type="om"/>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129 #hs">
+                  <app type="translation" xml:id="a_133">
+                     <rdg wit="#hs">que</rdg>
+                     <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">Et</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="om" xml:id="a_134">
+               <rdg wit="#Ars5059" type="om"/>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129 #hs">
+                  <app type="translation" xml:id="a_135">
+                     <rdg wit="#hs">ubi</rdg>
+                     <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">y</rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">quibus fracti non vacarent amplexibus, et magistros operum praefecit eis Hebraeos, se magistris operum praefecit Aegyptios, ut durius affligerent eos. Coxerunt ergo lateres ex quibus «aedificaverunt regi civitates tabernaculorum, Phithon et Ramessen.» Civitates quidem prius erant, sed non erant tabernaculorum, erantque in finibus Aegypti, et ideo muravit eas Pharao, ut ibi poneret armatos,</quote>
+            <bibl default="false" status="draft">hs</bibl>
+         </cit>
+         <p xml:id="Col.1142B">
+            <app type="semlex:faible" subtype="gramm" xml:id="a_136">
+               <rdg wit="#BL19DIII">a</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF152 #BnF155 #Maz312 #JenEl9596 #Bein129">pour</rdg>
+            </app> 
+            demourer 
+            <app type="add" xml:id="a_137">
+               <rdg wit="#BR987 #BnF155 #Maz312 #JenEl9596 #Ars5059 #Bein129 #BnF152">y</rdg>
+               <rdg wit="#BL19DIII" type="om"/>
+            </app> 
+            touz iours ausi com es tabernacles que nus ni peust entrer ne 
+            <app type="macro-semlex:faible" subtype="gramm" xml:id="a_138">
+               <rdg wit="#BR987 #BnF155 #Maz312 #JenEl9596 #Ars5059">
+                  <app type="transpo" xml:id="a_139">
+                     <rdg wit="#Ars5059 #Maz312 #BR987 #BnF155" xml:id="issir">issir</rdg>
+                     <rdg wit="#JenEl9596" xml:id="en">en</rdg>
+                  </app>
+                  <app xml:id="a_140">
+                     <rdg wit="#JenEl9596" corresp="#issir">issir</rdg>
+                     <rdg wit="#Ars5059 #Maz312 #BR987 #BnF155" corresp="#en">en</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BnF152 #BL19DIII #Bein129">issir</rdg>
+            </app> 
+            Ou par auẽture furent eles 
+            <app type="om" xml:id="a_141">
+               <rdg wit="#Ars5059" type="om"/>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">
+                  <app type="graph" xml:id="a_142">
+                     <rdg wit="#BR987 #Maz312">apelees</rdg>
+                     <rdg wit="#BnF155 #JenEl9596 #BL19DIII #Bein129">appelees</rdg>
+                     <rdg wit="#BnF152">apeleis</rdg>
+                  </app>
+               </rdg>
+            </app> 
+            des tab̾nacles 
+            <app type="ms" xml:id="a_143">
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">les ouurages</rdg>
+               <rdg wit="#hs #BL19DIII #Ars5059 #BnF155">
+                  <app type="translation" xml:id="a_144">
+                     <rdg wit="#hs">opero</rdg>
+                     <rdg wit="#Ars5059 #BnF155 #BL19DIII">louurage</rdg>
+                  </app>
+               </rdg>
+            </app>
+            leur fist faire li rois 
+            <app type="macro-semlex:nonsens" xml:id="a_145">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129" type="nonsens">
+                  <app type="graph" xml:id="a_146">
+                     <rdg wit="#BR987">qͥ plus estoit</rdg>
+                     <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #BL19DIII">qui plus estoit</rdg>
+                     <rdg wit="#JenEl9596">qui plus estꝭ</rdg>
+                     <rdg wit="#Bein129">qui plꝰ estoit</rdg>
+                  </app>
+                  <app type="semlex:fort" xml:id="a_147">
+                     <rdg wit="#JenEl9596 #BL19DIII">uil</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #Bein129">
+                        <app type="graph" xml:id="a_148">
+                           <rdg wit="#Maz312 #BR987 #BnF152">uieus</rdg>
+                           <rdg wit="#Ars5059 #BnF155">uieux</rdg>
+                           <rdg wit="#Bein129">uieulz</rdg>
+                        </app>
+                     </rdg>
+                  </app> 
+                  et 
+                  <app type="macro-semlex:fort" xml:id="a_149">
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #JenEl9596 #Bein129 #BL19DIII">
+                        <app type="macro-semlex:faible" subtype="morpholex">
+                           <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #JenEl9596 #Bein129">
+                              <app type="graph" xml:id="a_150">
+                                 <rdg wit="#BR987">despis q̃ traueillans.</rdg>
+                                 <rdg wit="#Ars5059">despiz q̃ traueillans.</rdg>
+                                 <rdg wit="#BnF155">despiz que trauaillans.</rdg>
+                                 <rdg wit="#Maz312">despis que trauillans</rdg>
+                                 <rdg wit="#JenEl9596">despit que trauaillãt</rdg>
+                                 <rdg wit="#Bein129">despis que traueillãs</rdg>
+                              </app>
+                           </rdg>
+                           <rdg wit="#BL19DIII">despiteux. que traueillant.</rdg>
+                        </app>
+                     </rdg>
+                     <rdg wit="#BnF152">traueillans.</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#hs">Aliud etiam opus, non tam grave quam servile, imposuit eis</rdg>
+            </app>
+            <app type="semlex:faible" subtype="syn" xml:id="a_151">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129 #hs">
+                  <app type="translation">
+                     <rdg wit="#hs">lutum</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                        <app type="graph">
+                           <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312">brai</rdg>
+                           <rdg wit="#BnF152">brais</rdg>
+                           <rdg wit="#JenEl9596 #Bein129">bray</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">boue</rdg>
+            </app> 
+            en 
+            <app type="semlex:faible" subtype="morpholex" xml:id="a_152">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                  <app type="graph" xml:id="a_153">
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #JenEl9596">corbeilles</rdg>
+                     <rdg wit="#BnF152">corbelles</rdg>
+                     <rdg wit="#Bein129">corbilles</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">corbillons</rdg>
+            </app> 
+            et 
+            <app type="om" xml:id="a_154">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                  <app type="semlex:faible" subtype="gramm">
+                     <rdg wit="#Ars5059">es</rdg>
+                     <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">en</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII" type="om"/>
+            </app> 
+            cophins 
+            <app type="macro-semlex:faible" subtype="gramm">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                  <app type="graph">
+                     <rdg wit="#BR987 #BnF155 #Maz312">de quoi</rdg>
+                     <rdg wit="#BnF152">de coi</rdg>
+                     <rdg wit="#Bein129 #JenEl9596">de quoy</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">dont</rdg>
+            </app> 
+            il est escrit 
+            <app type="macro-semlex:nonsens" xml:id="a_155">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                  <app type="macro-semlex:faible" subtype="gramm" xml:id="a_156">
+                     <rdg wit="#BnF155" type="nonsens">de Ioseph</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF152 #Maz312 #JenEl9596 #Bein129" type="nonsens">en Ioseph</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII #hs" type="om"/>
+            </app> 
+            et seruirent ẽ tele 
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_158">
+               <rdg wit="#BnF152">maniere</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #JenEl9596 #Bein129 #BL19DIII #vulg">
+                  <app type="translation" xml:id="a_159">
+                     <rdg wit="#hs">miseriis</rdg>
+                     <rdg wit="#BR987 #Ars5059 #BnF155 #Maz312 #JenEl9596 #Bein129 #BL19DIII">misere</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="semlex:faible" subtype="changdes" xml:id="a_160">
+               <rdg wit="#Ars5059 #BnF155 #Maz312 #Bein129 #BL19DIII #BnF152 #hs">
+                  <app type="translation" xml:id="a_161">
+                     <rdg wit="#Ars5059 #BnF155 #Maz312 #Bein129 #BL19DIII #BnF152">ccc. ans</rdg>
+                     <rdg wit="#hs">quadringentos annos</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BR987 #JenEl9596">
+                  <app type="graph" xml:id="a_162">
+                     <rdg wit="#BR987">młt grant tans</rdg>
+                     <rdg wit="#JenEl9596">moultz grant temps </rdg>
+                  </app>
+               </rdg>
+            </app> 
+            chest a dire q̃ les deerraĩs .xl. ans des .ͨiiii. ans 
+            <app type="add" xml:id="a_163">
+               <rdg wit="#BR987 #JenEl9596" type="add">
+                  <app type="graph" xml:id="a_164">
+                     <rdg wit="#BR987">qͥl i furent</rdg>
+                     <rdg wit="#JenEl9596">quilz y furẽt.</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Ars5059 #BnF155 #Maz312 #Bein129 #BL19DIII #BnF152"/>
+            </app> 
+            furent il en tele misere et finerẽt li .ͨiiii. an en teil 
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_165">
+               <rdg wit="#BnF155 #Ars5059">maniere</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">misere</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">quasi in tabernaculis semper excubantes, ne quis posset ingredi, vel egredi sine regis nutu: vel «tabernaculorum,» id est pauperum prius, et opero illorum illas ditavit; vel, ut alia littera habet, «positionum,» ubi scilicet fiscus reponeretur. Aliud etiam opus, non tam grave quam servile, imposuit eis, ut lutum platearum et sordes vicorum cophinis exportarent, de quo legitur: «Manus ejus in cophino servierunt (Psal. LXXX).» Tertium etiam addidit opus, secundum Josephum, ut fluvium per multas derivationes dividerent, et circumdarent civitates fossatis, ne eas inundare fluvius valeret, et jam quadringentos annos in his miseriis expenderunt, id est compleverunt. Quanto magis autem opprimebantur, tanto magis Deo auctore multiplicabantur.</quote>
+            <bibl default="false" status="draft">hs</bibl>
+         </cit>
+         <p xml:id="rubrica.cap.IV.de.submersione.parvulorum"> 
+            du ꝯmãdemẽt 
+            <app type="semlex:faible" subtype="gramm" xml:id="a_166">
+               <rdg wit="#BL19DIII">de</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">des</rdg>
+            </app>
+            <app type="transpo" xml:id="a_167">
+               <rdg wit="#BL19DIII" xml:id="noyer">noyer</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129" xml:id="enfans">enfans</rdg>
+            </app>
+            <app type="add" xml:id="a_168">
+               <rdg wit="#BL19DIII">les</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129"/>
+            </app>
+            <app xml:id="a_169">
+               <rdg wit="#BL19DIII" corresp="#enfans">enfans</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129" corresp="#noyer">noyer</rdg>
+            </app>
+            <app type="macrostruct" xml:id="a_170">
+               <rdg wit="#BL19DIII">.II.</rdg>
+               <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129" type="om"/>
+               <rdg wit="#Ars5059">.III.</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">CAP. IV. De submersione parvulorum.</quote>
+            <bibl default="false" status="draft">hs</bibl>
+         </cit>
+         <p xml:id="Es.1.15">
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_171">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #Bein129">
+                  <app type="graph" xml:id="a_172">
+                     <rdg wit="#BR987">boidie</rdg>
+                     <rdg wit="#Ars5059 #BnF155 #Maz312 #BnF152">boisdie</rdg>
+                     <rdg wit="#Bein129">boisoie</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#JenEl9596">tromperie ou finesse</rdg>
+               <rdg wit="#BL19DIII">mauuaistie</rdg>
+            </app>
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_173">
+               <rdg wit="#BnF155 #Ars5059">uentrieres des hebrieus</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">
+                  <app type="graph" xml:id="a_174">
+                     <rdg wit="#BR987">melaleresse des hebrieus</rdg>
+                     <rdg wit="#Maz312">melaleresses des hebrieus</rdg>
+                     <rdg wit="#BnF152">milaleresses des hebrieꝰ</rdg>
+                     <rdg wit="#JenEl9596">mellaleresses des hebrieux</rdg>
+                     <rdg wit="#Bein129">melaleresses des hebrieux</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">matrones qui receuoient le enfans de hebrieux.</rdg>
+            </app>
+         </p>
+         <p xml:id="Es.1.16">
+            Car il dist et ꝯmanda as melaleresse des hebrieus dont li une auoit anon sephora et li autre phua que qũat eles
+            <app type="ms" xml:id="a_175">
+               <rdg wit="#BR987 #BnF152 #Maz312 #Bein129 #Ars5059 #BnF155">alaissent</rdg>
+               <rdg wit="#JenEl9596 #BL19DIII">iroient</rdg>
+            </app>
+            a
+            <app type="macro-semlex:faible" subtype="morpholex" xml:id="a_176">
+               <rdg wit="#BL19DIII">lenfantement</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #JenEl9596 #Bein129">lenfanter</rdg>
+            </app> 
+            des heb̾eus. q̃les ochesissent les enfans
+            <app type="om" xml:id="a_177">
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Maz312 #BL19DIII #Bein129">masles</rdg>
+               <rdg wit="#JenEl9596" type="om"/>
+            </app>
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_178">
+               <rdg wit="#BR987 #BnF152 #Maz312 #Bein129 #Ars5059 #BnF155">
+                  <app type="graph" xml:id="a_179">
+                     <rdg wit="#Ars5059 #BR987 #Maz312">baisseletes</rdg>
+                     <rdg wit="#BnF152">baiseletes</rdg>
+                     <rdg wit="#BnF155">boisseletes</rdg>
+                     <rdg wit="#Bein129">baisselettes</rdg>
+                  </app> 
+               </rdg>
+               <rdg wit="#JenEl9596 #BL19DIII">
+                  <app type="semlex:faible" subtype="morpholex" xml:id="a_180">
+                     <rdg wit="#JenEl9596">filletes</rdg>
+                     <rdg wit="#BL19DIII">filles</rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <p xml:id="CAP.III.Col.1142C">
+            Et desisent qͥl fuissent 
+            <app type="macro-semlex:fort" subtype="rcapcs">
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BL19DIII #Bein129">mort</rdg>
+               <rdg wit="#Ars5059 #BnF155">mort nez</rdg>
+            </app> 
+            ⁊ cest ꝯmãt fist il 
+            <app type="om" xml:id="a_181">
+               <rdg wit="#BnF155 #Ars5059" type="om"/>
+               <rdg wit="#BR987 #BnF152 #JenEl9596 #Maz312 #BL19DIII #Bein129">
+                  <app type="semlex:faible" subtype="gramm">
+                     <rdg wit="#BR987 #JenEl9596 #Maz312 #BL19DIII #Bein129">tant</rdg>
+                     <rdg wit="#BnF152">tout</rdg>
+                  </app>
+               </rdg>
+            </app> 
+            p̃ chou q̃ les femes ne li pooient g̾uer et les uoloiẽt ward̾ a 
+            <app type="add" xml:id="a_182">
+               <rdg wit="#BR987 #BnF152 #Maz312 #Bein129 #Ars5059 #BnF155 #JenEl9596">leur</rdg>
+               <rdg wit="#BL19DIII" type="om"/>
+            </app> 
+            lux̾e tant p̃ chou q̃ uns sa- ges de leur loi li auoit dit q̃ uns enfes malles des hebreus
+            <app type="ms" xml:id="a_183">
+               <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596 #BL19DIII #hs">
+                  <app type="translation" xml:id="a_184">
+                     <rdg wit="#hs">nasciturum</rdg>
+                     <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596 #BL19DIII">
+                        <app type="graph" xml:id="a_185">
+                           <rdg wit="#JenEl9596 #BL19DIII">naistroit</rdg>
+                           <rdg wit="Ars5059 #BnF155 #BnF152 #Maz312 #Bein129">naisteroit</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BR987">naissoit</rdg>
+            </app>
+            <app type="semlex-faible" subtype="rcapcs" xml:id="a_186">
+               <rdg wit="#JenEl9596 #BR987">Dieu</rdg>
+               <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #BL19DIII #Bein129">il</rdg>
+            </app>
+            <app type="add" xml:id="a_187">
+               <rdg wit="#BL19DIII" type="add">Ce fu moyses.</rdg>
+               <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596 #BR987 #hs"/>
+            </app>
+            mais p̃ chou q̃ les 
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_188">
+               <rdg wit="#Ars5059 #BnF155 #BL19DIII">uentrieres</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">melaleresses</rdg>
+            </app>
+            <app type="semelex:faible" subtype="syn" xml:id="a_189">
+               <rdg wit="#BL19DIII #BnF155">
+                  <app type="ms" xml:id="a_190">
+                     <rdg wit="#BL19DIII">creignoient</rdg>
+                     <rdg wit="#BnF155">craindrent</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Ars5059 #BnF152 #Maz312 #Bein129 #JenEl9596 #BR987 #hs">
+                  <app type="translation" xml:id="a_191">
+                     <rdg wit="#hs">Timuerunt</rdg>
+                     <rdg wit="#Ars5059 #BnF152 #Maz312 #Bein129 #JenEl9596 #BR987">cremirent</rdg>
+                  </app>
+               </rdg>
+            </app>
+            <app type="om" xml:id="a_192">
+               <rdg wit="#Bein129" type="om"/>
+               <rdg wit="Ars5059 #BnF155 #BnF152 #Maz312 #BL19DIII #JenEl9596 #BR987 #hs">
+                  <app type="translation" xml:id="a_193">
+                     <rdg wit="#vulg">universos</rdg>
+                     <rdg wit="Ars5059 #BnF155 #BnF152 #Maz312 #BL19DIII #JenEl9596 #BR987">tous</rdg>
+                  </app>
+                  les egyptiiens
+               </rdg>
+            </app>
+            <app type="add" xml:id="a_194">
+               <rdg wit="#BL19DIII" type="add">par auant</rdg>
+               <rdg wit="#Ars5059 #BnF155 #BnF152 #Maz312 #Bein129 #JenEl9596 #BR987"/>
+            </app>
+            les hebriewes estoient sages de
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_195">
+               <rdg wit="#Ars5059 #BnF155 #BL19DIII">denfanter</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">melaler</rdg>
+            </app>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_196">
+               <rdg wit="#BR987 #BnF152 #Maz312 #BnF155 #JenEl9596 #Bein129 #BL19DIII">qui</rdg>
+               <rdg wit="#Ars5059">Car</rdg>
+            </app>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_197">
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BnF155 #Ars5059">qͥ</rdg>
+               <rdg wit="#BL19DIII">quant</rdg>
+            </app>
+            <app type="transpo" xml:id="a_198">
+               <rdg wit="#BL19DIII" xml:id="uenir">uenir</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BnF155 #Ars5059" xml:id="a_elles">a elles</rdg>
+            </app>
+            <app type="transpo" xml:id="a_199">
+               <rdg wit="#BL19DIII" corresp="#a_elles">a elles</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #BnF155 #JenEl9596 #Bein129 #Ars5059" corresp="#uenir">uenir</rdg>
+            </app>
+            <app type="add" xml:id="a_200">
+               <rdg wit="#BL19DIII" type="add">Cy</rdg>
+               <rdg wit="#BR987 #BnF152 #BnF155 #Maz312 #JenEl9596 #Bein129 #Ars5059 #hs"/>
+            </app>
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_201">
+               <rdg wit="#BL19DIII">saint augustin</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #BnF155 #Bein129 #Ars5059">augustins</rdg>
+            </app>
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_202">
+               <rdg wit="#Ars5059">mentirent ⁊ pechierent</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BL19DIII #BnF155">pechierẽt</rdg>
+            </app>
+            Car il dist 
+            <app type="om" xml:id="a_203">
+               <rdg wit="Ars5059 #hs"/>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BL19DIII #BnF155">delles</rdg>
+            </app>
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_204">
+               <rdg wit="#BL19DIII">pardurable</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #Ars5059 #Bnf155">ꝑmanable</rdg>
+            </app>
+            <app type="semlex:faible" subtype="gramm" xml:id="a_205">
+               <rdg wit="Ars5059 #BnF155">li</rdg>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BL19DIII #hs">
+                  <app type="translation" xml:id="a_206">
+                     <rdg wit="#hs">earum</rdg>
+                     <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BL19DIII">leurs</rdg>
+                  </app>
+               </rdg>
+            </app> 
+            loiiers ẽ cest siecle 
+            <app type="om" xml:id="a_207">
+               <rdg wit="#Ars5059"/>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BL19DIII #Bnf155">de</rdg>
+            </app> 
+            t̾rien g̾redon et 
+            <app type="om" xml:id="a_208">
+               <rdg wit="#Ars5059 #Bnf155"/>
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BL19DIII">de</rdg>
+            </app> 
+            mõdaine recõpensacion. 
+         </p>
+         <p xml:id="Es.1.17"> 
+            Mes les 
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_209">
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">melaleresses</rdg>
+               <rdg wit="#Ars5059 #BnF155 #BL19DIII">uentrieres</rdg>
+            </app>
+            <app type="semlex:faible" subtype="ms" xml:id="a_210">
+               <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #vulg #BnF155">
+                  <app type="translation" xml:id="a_211">
+                     <rdg wit="#vulg">timuerunt</rdg>
+                     <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129 #BnF155">
+                        <app type="semlex:faible" subtype="syn" xml:id="a_212">
+                           <rdg wit="#BnF155">craindrent</rdg>
+                           <rdg wit="#BR987 #BnF152 #Maz312 #JenEl9596 #Bein129">cremirent</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">creignoient</rdg>
+            </app>
+         </p>
+         <p xml:id="Es.1.18">
+            <app type="transpo" xml:id="a_213">
+               <rdg wit="#BL19DIII" xml:id="Et_le_roy">Et le roy</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Bein129 #JenEl9596 #Maz312" xml:id="le_sceut">le sceut</rdg>
+            </app>
+            <app xml:id="a_214">
+               <rdg wit="#BL19DIII" corresp="#le_sceut">le sceut</rdg>
+               <rdg wit="#BR987 #Ars5059 #BnF155 #BnF152 #Bein129 #JenEl9596 #Maz312" corresp="#Et_le_roy">Et le roy</rdg>
+            </app>
+         </p>
+         <p xml:id="Es.1.19">
+            <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_215">
+               <rdg wit="#BR987 #BnF152 #Bein129 #JenEl9596 #Maz312">le science de melaleresses</rdg>
+               <rdg wit="#Ars5059 #BnF155 #BL19DIII #vulg">
+                  <app type="translation" xml:id="a_216">
+                     <rdg wit="#vulg">obstetricandi scientiam</rdg>
+                     <rdg wit="#BL19DIII #BnF155 #Ars5059">
+                        <app type="macro-semlex:faible" subtype="rcapcs" xml:id="a_217">
+                           <rdg wit="#Ars5059 #BnF155">
+                              <app type="graph" xml:id="a_218">
+                                 <rdg wit="#Ars5059">la science de traueillier</rdg>
+                                 <rdg wit="#BnF155">la science de trauaillier</rdg>
+                              </app>
+                           </rdg>
+                           <rdg wit="#BL19DIII">la science denfanter</rdg>
+                        </app>
+                     </rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <p xml:id="Es.1.20">
+            <app type="semlex:faible " subtype="rcapcs" xml:id="a_219">
+               <rdg wit="#BR987 #BnF152 #Bein129 #JenEl9596 #Maz312">
+                  <app type="graph" xml:id="a_220">
+                     <rdg wit="#BR987 #BnF152 #Bein129 #Maz312">melaleresses</rdg>
+                     <rdg wit="#JenEl9596">mameleresses</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII #Ars5059 #BnF155">uentrieres</rdg>
+            </app>
+         </p>
+         <p xml:id="Es.1.21">
+            <app type="ms" xml:id="a_221">
+               <rdg wit="#BR987 #BnF152 #Bein129 #JenEl9596 #Maz312">dieu</rdg>
+               <rdg wit="#BnF155 #Ars5059 #BL19DIII">il</rdg>
+            </app>
+            <app type="semlex:faible " subtype="rcapcs" xml:id="a_222">
+               <rdg wit="#BR987 #BnF152 #Bein129 #JenEl9596 #Maz312">
+                  <app type="graph" xml:id="a_223">
+                     <rdg wit="#BR987 #BnF152 #Bein129 #Maz312">melaleresses</rdg>
+                     <rdg wit="#JenEl9596">mameleresses</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII #Ars5059 #BnF155">
+                  <app type="graph" xml:id="a_224">
+                     <rdg wit="#BnF155 #BL19DIII">uentrieres</rdg>
+                     <rdg wit="#Ars5059">uentriereres</rdg>
+                  </app>
+               </rdg>
+            </app>
+         </p>
+         <p xml:id="Col.1143">
+            Qñt pharaons si con li .m̃. dist ẽ hist uit q̃ ses 
+            <app type="semlex:fort" subtype="rcapcs" xml:id="a_225">
+               <rdg wit="#BR987 #BnF152 #Bein129 #Maz312 #Ars5059">
+                  <app type="semlex:faible" subtype="syn" xml:id="a_226">
+                     <rdg wit="#BR987 #BnF152 #Bein129 #Maz312">boisdies</rdg>
+                     <rdg wit="#Ars5059">boiseries</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#BL19DIII">mauuaistiez et tricheries</rdg>
+               <rdg wit="#JenEl9596">subtilitez</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">Videns ergo Pharao dolos sibi non prodesse</quote>
+            <bibl>hs</bibl>
+         </cit>
+         <p xml:id="Es.1.22">
+            et dist. getes el flueue tous les enfans malles des hebrieus et les 
+            <app type="semlex:faible" subtype="rcapcs" xml:id="a_227">
+               <rdg wit="#BR987 #BnF152 #Bein129 #JenEl9596 #Maz312 #BnF155 #JenEl9596">
+                  <app type="graph" xml:id="a_228">
+                     <rdg wit="#BR987 #BnF155 #BnF152 #Maz312 #JenEl9596">baisseletes</rdg>
+                     <rdg wit="#Bein129">baisselettes</rdg>
+                  </app>
+               </rdg>
+               <rdg wit="#Ars5059">puceletes</rdg>
+               <rdg wit="#BL19DIII">filles</rdg>
+            </app>
+         </p>
+         <cit>
+            <quote xml:lang="la">vulg</quote>
+            <bibl>praecepit autem Pharao omni populo suo dicens quicquid masculini sexus natum fuerit in flumen proicite quicquid feminei reservate</bibl>
+         </cit>
+      </body>
+   </text>
+</TEI>

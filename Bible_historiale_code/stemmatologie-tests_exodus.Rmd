@@ -1,0 +1,78 @@
+---
+title: "stemmatologie Bible historiale"
+author: "ANONYMISED"
+date: "2025-12-5"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+```{r}
+library("stemmatology")
+library("ggplot2")
+source("functions_new.R")
+library("phangorn")
+```
+
+# Phylogenetic methods
+
+```{r}
+data = import.TEIApparatus_corr(file = "Exode.xml", appTypes = NULL)
+
+data = data[!rownames(data) %in% c("a_6", "a_98"),]
+class(data) = "numeric"
+#data[grep(pattern = ",", data)] = NA
+#data[grep(pattern = ",", data)] = NA
+apply(X = is.na(data), MARGIN = 2, FUN = sum) / nrow(data)
+#data = data[, c("A", "B", "H", "J", "K", "M", "P")]
+data = phyDat(as.matrix(t(data)), type = "USER", levels = 0:10, ambiguity=NA)
+```
+
+```{r}
+mm_start <- random.addition(data)
+# Applying the pratchet method for maximum parsimony
+# Default, fitch + SPR
+mm_tree <- pratchet(data, start = mm_start, minit = 1000, maxit = 10000, all = TRUE, trace = 0, method = "fitch", rearrangements = "SPR", perturbation = "ratchet") # "The "fitch" algorithm only works correct for binary trees"
+```
+
+```{r}
+mm_tree
+```
+
+```{r}
+parsimony(mm_tree, data)
+```
+
+```{r}
+# Determining branch length
+mm_tree <- acctran(mm_tree, data)
+# Eliminating too short branches, to integrate polytomies/multifurcations
+# we prune away internal edges of length tol (default = 1e-08), so our trees may contain multifurcations.
+mm_tree  <- di2multi(mm_tree)
+```
+
+```{r, fig.width=7, fig.height=7}
+plot(consensus(mm_tree), "unrooted", no.margin=TRUE)
+title("Unrooted consensus tree", line = -2)
+
+for(i in 1:length(mm_tree)){
+  plotBS(mm_tree[[i]], mm_tree, type = "unrooted", no.margin=TRUE)
+  title(paste("Alternative tree", i , "in", length(mm_tree)), line = -2)
+  add_support(mm_tree[[i]], mm_tree)
+  #plot(mm_tree[[i]], type = "unrooted", main="Unrooted tree")
+}
+```
+
+And compare with neighbour joining,
+```{r, fig.width=8, fig.height=8}
+dm <- dist.ml(data)
+tree <- NJ(dm)
+plot(tree, "unrooted", cex = 0.8, no.margin=TRUE)
+```
+```{r, fig.width=7, fig.height=7}
+tree <- UNJ(dm)
+plot(tree, "unrooted", no.margin = TRUE)
+```
+
